@@ -72,5 +72,5 @@ Without the database variable, Townlight Courts remains deterministic and statel
 
 ## License
 
-Code: AGPL-3.0-only, with the TownLight Public Institution Exception for qualifying deployments. See [LICENSE](LICENSE) and [LICENSE-EXCEPTION.md](LICENSE-EXCEPTION.md).
+Code: Apache-2.0. See [LICENSE](LICENSE).
 Documentation: CC BY 4.0 ([LICENSE-DOCS](LICENSE-DOCS)).
